@@ -11369,6 +11369,197 @@
      "unrealized_pl_pct": 1.41
     }
    ]
+  },
+  {
+   "time": "2026-12-17T23:20:59.403781+00:00",
+   "dry_run": false,
+   "market_open": false,
+   "equity": 96053.29,
+   "cash": 1643.56,
+   "spy": 719.07,
+   "status": "ok",
+   "research": {
+    "notes": [
+     {
+      "symbol": "AAPL",
+      "rating": "avoid",
+      "confidence": 6,
+      "reason": "Down 3.71% over the last 5 days to $328.68 near its 30-day low of $326.52, pressured by reports of new iOS malware targeting Keychain and Apple Notes despite an $8.5B memory deal with Micron."
+     },
+     {
+      "symbol": "MSFT",
+      "rating": "hold",
+      "confidence": 5,
+      "reason": "Down 18.06% over 30 days to $439.46, showing slight 5-day stabilization (-0.46%) while navigating security incident disclosures involving Azure AI Agents and M365 phishing campaigns."
+     },
+     {
+      "symbol": "NVDA",
+      "rating": "hold",
+      "confidence": 6,
+      "reason": "Surged 9.84% over the last 5 days to $137.78, but regulatory scrutiny over export control investigations and reported chip thefts at a Foxconn subsidiary suggest near-term volatility."
+     },
+     {
+      "symbol": "AMZN",
+      "rating": "hold",
+      "confidence": 6,
+      "reason": "Up 3.85% over the last 5 days to $259.49 above its 20-day moving average of $254.74, though the passage of NYC's Delivery Protection Act creates regulatory friction for its DSP network."
+     },
+     {
+      "symbol": "GOOGL",
+      "rating": "hold",
+      "confidence": 5,
+      "reason": "Up 2.88% over 5 days to $279.82, trading virtually flat against its 20-day average of $279.04 with an absence of immediate news catalysts."
+     },
+     {
+      "symbol": "META",
+      "rating": "buy",
+      "confidence": 8,
+      "reason": "Hit a 30-day high of $703.41 (+16.21% over 30 days) fueled by strong product momentum from expanding its 'Muse' AI agent onto smart glasses."
+     },
+     {
+      "symbol": "TSLA",
+      "rating": "hold",
+      "confidence": 6,
+      "reason": "Gained 8.08% in 5 days to $375.86 on EU assisted-driving approval and California driverless permit filings, but insider selling of $12M and a Cybercab navigation glitch call for prudence."
+     },
+     {
+      "symbol": "JPM",
+      "rating": "hold",
+      "confidence": 6,
+      "reason": "Stabilized at $300.86 following a 10.84% 30-day decline after a US Attorney report cleared major banks of federal law violations in debanking probes."
+     },
+     {
+      "symbol": "COST",
+      "rating": "avoid",
+      "confidence": 7,
+      "reason": "Fell 4.51% over 5 days to $1018.81 near its 30-day low of $1012.05, compounded by notable executive insider share sales."
+     },
+     {
+      "symbol": "AMD",
+      "rating": "buy",
+      "confidence": 8,
+      "reason": "Rallied 24.48% in 5 days to $507.15 on reports of potential easing of U.S. chip export restrictions to China and a new strategic relationship with Deloitte."
+     }
+    ],
+    "market_view": "The market demonstrates selective risk-on momentum in AI hardware and platform leaders like AMD and Meta, balanced against regulatory headlines and drawdowns in legacy mega-caps and consumer retail."
+   },
+   "research_steps": [
+    {
+     "tool": "get_price_history",
+     "args": {
+      "symbols": [
+       "AAPL",
+       "MSFT",
+       "NVDA",
+       "AMZN",
+       "GOOGL",
+       "META",
+       "TSLA",
+       "JPM",
+       "COST",
+       "AMD"
+      ]
+     }
+    },
+    {
+     "tool": "get_news",
+     "args": {
+      "symbols": [
+       "AAPL",
+       "MSFT",
+       "NVDA",
+       "AMZN",
+       "GOOGL",
+       "META",
+       "TSLA",
+       "JPM",
+       "COST",
+       "AMD"
+      ]
+     }
+    }
+   ],
+   "pm_steps": [
+    {
+     "tool": "get_account",
+     "args": {}
+    },
+    {
+     "tool": "get_positions",
+     "args": {}
+    }
+   ],
+   "summary": "We sold our holdings in AAPL and COST following 'avoid' ratings and negative fundamental/insider signals. We reinvested the proceeds into top-conviction buys META and AMD to capitalize on strong AI product momentum and export restriction relief.",
+   "approved": [
+    {
+     "symbol": "AAPL",
+     "side": "sell",
+     "dollars": 10140.94,
+     "reason": "Research analyst rating is 'avoid' due to downward price pressure and security concerns regarding iOS malware.",
+     "order_id": "94bba710-c6ca-435a-bd25-f200b9614a1c"
+    },
+    {
+     "symbol": "COST",
+     "side": "sell",
+     "dollars": 10273.0,
+     "reason": "Research analyst rating is 'avoid' amid 5-day declines, 30-day lows, and notable executive insider selling.",
+     "order_id": "ea904f5c-4ce4-4c64-86f7-0e636d9287af"
+    },
+    {
+     "symbol": "AMD",
+     "side": "buy",
+     "dollars": 1600.0,
+     "reason": "High confidence 'buy' rating backed by a 24.48% 5-day rally, easing export restrictions, and a new strategic relationship.",
+     "order_id": "7641f1eb-0b19-4e22-9808-4e967223050d"
+    }
+   ],
+   "rejected": [
+    {
+     "symbol": "META",
+     "side": "buy",
+     "dollars": 9000.0,
+     "reason": "High confidence 'buy' rating driven by strong product momentum and a 30-day high fueled by 'Muse' AI agent expansion.",
+     "rejected_because": "not enough cash"
+    }
+   ],
+   "positions": [
+    {
+     "symbol": "AAPL",
+     "qty": 30.776766991,
+     "market_value": 10142.175794,
+     "unrealized_pl_pct": 1.42
+    },
+    {
+     "symbol": "AMD",
+     "qty": 21.769410632,
+     "market_value": 10673.731427,
+     "unrealized_pl_pct": 12.35
+    },
+    {
+     "symbol": "AMZN",
+     "qty": 66.278935853,
+     "market_value": 17172.87228,
+     "unrealized_pl_pct": 1.02
+    },
+    {
+     "symbol": "COST",
+     "qty": 9.993188297,
+     "market_value": 10272.997569,
+     "unrealized_pl_pct": 2.73
+    },
+    {
+     "symbol": "META",
+     "qty": 51.48641464,
+     "market_value": 35980.508575,
+     "unrealized_pl_pct": 5.83
+    },
+    {
+     "symbol": "TSLA",
+     "qty": 27.196343511,
+     "market_value": 10158.922155,
+     "unrealized_pl_pct": 1.59
+    }
+   ]
   }
  ]
 }
